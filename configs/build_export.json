@@ -1,0 +1,9 @@
+{
+  "class": "Sorceress",
+  "ascendancy": "Stormweaver",
+  "level": 86,
+  "main_skill": "Spark",
+  "spirit_total": 188,
+  "spirit_reserved": 170,
+  "resists": { "fire": 69, "cold": 75, "lightning": 75, "chaos_ci": true }
+}
